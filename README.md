@@ -1,1 +1,1 @@
-# keypulse
+# KeyPulse, yayıncılar ve oyuncular için ekranı kalabalıklaştırmadan ve ek donanım maliyeti çıkarmadan hızlı kontrol sunan sade bir arka plan asistanıdır. Seçilen 6 harfe 4 saniye basılı tutarak uygulamalar arasında geçiş yapmanızı sağlar, mod kontrollü ses ayarıyla tekerlek/düğme kullanımını esnetir ve ayarlar tamamlandığında yalnızca sistem tepsisinde sessizce çalışır.
